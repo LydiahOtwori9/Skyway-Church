@@ -1,0 +1,593 @@
+/* General styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color:#142947;
+}
+/* Top bar */
+.top-bar {
+    background-color: #102744;
+    color: white;
+    padding: 10px 5%;
+    font-size: 13px;
+}
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: #102744 ! important;
+}
+
+.nav-link {
+    color: #102744 ! important;
+    font-weight: 600;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Footer */
+.footer {
+    background-color: #102744;
+    color: white;
+    padding: 40px 0 20px;
+}
+
+.hero {
+    min-height: 550px;
+    background-image:
+         linear-gradient(rgba(0, 0, 0, 0.55),
+         rgba(0, 0, 0, 0.55)),
+         url("../images/church.jpg.84678803de0f.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #c49a45;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.hero-button:hover {
+    background-color: #a77d2d;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 21px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    transition: 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+
+.church-intro {
+    padding: 70px 8%;
+    background-color: #f7f8fa;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: #102744;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 45px;
+}
+
+.mission-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+
+}
+
+.mission-box {
+    background: white;
+    padding: 35px 25px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+    border-bottom: 4px solid #c49a45;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.mission-box h3 {
+    color: #555;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.upcoming-events {
+    padding: 70px 8%;
+    text-align: center;
+    background: white;
+}
+
+.events-heading h2 {
+    color: #102744;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.events-heading p{
+    color: #666;
+    margin-bottom: 40px;
+
+}
+
+.events-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.event-card {
+    background: white;
+    padding: 30px 22px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 320px;
+    text-align: center;
+    border: 1px solid #eee;
+
+}
+
+.event-date {
+    background: #102744;
+    color: white;
+    width: 65px;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.event-date h3 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.event-date span {
+    font-size: 13px;
+
+}
+
+.event-card > h3 {
+    color: #666;
+    line-height: 1.7;
+}
+
+.events-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 13px 28px;
+    background: #c49a45;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.giving-section {
+    background: #102744;
+    padding: 70px 8%;
+    text-align: center;
+    color: white;
+}
+
+.giving-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.giving-content h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.giving-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.giving-button {
+    display: inline-block;
+    background: #c49a45;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.page-banner {
+    background:
+         linear-gradient(rgba(16, 39, 68, 0.75),
+         rgba(16, 39, 68, 0.75));
+         url("../images/giving.2876809ad429.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 90px 20px;
+    text-align: center;
+    color: white;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+
+}
+
+.page-banner p {
+    font-size: 18px;
+}
+
+.about-intro {
+    padding: 65px 10%;
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about-intro p,
+.beliefs-section p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.about-mission {
+    background: #f7f8fa;
+    padding: 65px 8%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+
+}
+.about-box {
+    background: white;
+    padding: 35px 25px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+    text-align: center;
+    border-bottom: 4px solid #c49a45;
+}
+
+.about-box h2 {
+    color: #102744;
+    font-size: 21px;
+
+}
+
+.about-box p {
+    color: #555;
+    line-height: 1.8;
+
+}
+
+.beliefs-section {
+    padding: 65px 10%;
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+@media (max-width: 768px) {
+    .page-banner h1 {
+        font-size: 28px;
+    }
+}
+
+.page-banner {
+    background:
+         linear-gradient(rgba(16, 39, 68, 0.75),
+         rgba(16, 39, 68, 0.75)),
+         url("../images/About Us.8e2b088cf60e.jpg");
+
+    background-size: cover;
+    background-position: center;
+    padding: 90px 20px;
+    text-align: center;
+    color: white;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.page-banner p {
+    font-size: 18px;
+}
+
+.about-intro {
+    padding: 65px 10%;
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about-intro h2,
+.beliefs-section h2{
+    color: #102744;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about-intro p,
+.beliefs-section p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.about-mission {
+    background: #f7f8fa;
+    padding: 65px 8%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.about-box {
+    background: white;
+    padding: 35px 25px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+    text-align: center;
+    border-bottom: 4px solid #c49a45;
+}
+
+.about-box h2 {
+    color: #102744;
+    font-size: 21px;
+}
+
+.about-box p {
+    color: #555;
+    line-height: 1.8;
+}
+
+.beliefs-section {
+    padding: 65px 10%;
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+@media (max-width: 768px) {
+    .events-page-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.giving-intro {
+    padding: 65px 10%;
+    text-align: center;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.giving-intro {
+    color: #102744;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.giving-intro p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+
+}
+
+.giving-options {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    background: #f7f8fa;
+    padding: 65px 8%;
+}
+
+.giving-card {
+    background: white;
+    padding: 35px 25px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+    text-align: center;
+    border-bottom: 4px solid #c49a45;
+    box-shadow: 0 3px 12px;
+rgba(0, 0, 0, 0.06);
+}
+
+.giving-card h3 {
+    color: #102744;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.giving-card p {
+    color: #555;
+    line-height: 1.8;
+
+}
+
+.giving-scripture {
+    background: #102744;
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.giving-scripture h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.giving-scripture p {
+    font-size: 21px;
+    font-style: italic;
+}
+
+.giving-scripture span {
+    color: #c49a45;
+    font-weight: bold;
+}
+
+.giving-contact {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.giving-contact h2 {
+    color: #102744;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.giving-contact p {
+    color: #555;
+    line-height: 1.8;
+}
+
+.giving-contact a {
+    color: #c49a45;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.giving-contact a:hover {
+    text-decoration: underline;
+}
+
+/* EVENTS PAGE */
+.events-page {
+    padding: 70px 8%;
+    background: #f7f8fa;
+    text-align: center;
+
+}
+
+.events-page-heading h2 {
+    color: #102744;
+    font-size: 30px;
+    margin-bottom: 15px;
+
+}
+
+.events-page-heading p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 45px;
+
+}
+
+.events-page-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.full-event-card {
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-left: 4px solid #c49a45;
+    border-radius: 5px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+}
+
+.full-event-card h3 {
+    color: #102744;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.full-event-card p {
+   color: #555;
+    line-height: 1.8;
+}
+
+.full-event-card span {
+    display: inline-block;
+    color: #a77d2d;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .events-page-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
