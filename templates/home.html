@@ -1,0 +1,102 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="hero">
+         <div class="hero-content">
+
+             <h1>WELCOME TO SKYWAY CHURCH</h1>
+
+<p>Growing together in faith, hope and love.</p>
+             <a href="{% url 'about' %}"
+class="hero-button">
+                 DISCOVER MORE
+             </a>
+         </div>
+</section>
+
+<section class="church-intro">
+    <div class="section-heading">
+        <h2>WELCOME TO SKYWAY CHURCH</h2>
+        <P>Growing together in faith, hope and love.</P>
+    </div>
+
+    <div class="mission-container">
+        <div class="mission-box">
+            <h3>OUR MISSION</h3>
+            <P>
+                To share God's love, spread the gospel and lead people into a meaningful relationship with Jesus Christ.
+            </P>
+        </div>
+        <div class="mission-box">
+            <h3>OUR VISION</h3>
+            <P>
+                To be a Christ-centred community transforming lives through faith, love and service.
+            </P>
+        </div>
+        <div class="mission-box">
+            <h3>OUR VALUES</h3>
+            <P>
+                Faith, love, unity, compassion, integrity and service to others.
+            </P>
+        </div>
+
+    </div>
+</section>
+
+<section class="upcoming-events">
+    <div class="events-heading">
+        <h2>UPCOMING EVENTS</h2>
+        <p>Join us as we worship,learn and grow together.</p>
+    </div>
+    <div class="events-container">
+
+        <div class="event-card">
+            <div class="event-date">
+                <h3>14</h3>
+                <span>DEC</span>
+            </div>
+            <h3>Sabbath Worship</h3>
+            <p>Join us for a special time of worship, prayer and fellowship.</p>
+        </div>
+
+            <div class="event-card">
+                <div class="event-date">
+                    <h3>20</h3>
+                    <span>DEC</span>
+                </div>
+                <h3>Youth Fellowship</h3>
+                <p>A time for young people to connect, share and grow in faith.</p>
+            </div>
+
+            <div class="event-card">
+                <div class="event-date">
+                    <h3>27</h3>
+                    <span>DEC</span>
+                </div>
+                <h3>Prayer Meeting</h3>
+                <p>Come together as we seek God through prayer and worship.</p>
+            </div>
+
+    </div>
+
+    <a href="{% url 'events' %}"
+class="events-button">
+
+    </a>
+</section>
+
+<section class="giving-section">
+    <div class="giving-content">
+        <h2>SUPPORT THE WORK OF GOD</h2>
+
+        <P>Your generosity helps us spread the Gospel, support our community and make a difference in people's lives.</P>
+
+        <a href="{% url 'giving' %}"
+class="giving-button">
+            GIVE TODAY
+        </a>
+    </div>
+</section>
+
+{% endblock %}
